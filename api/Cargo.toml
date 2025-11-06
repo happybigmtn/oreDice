@@ -1,0 +1,17 @@
+[package]
+name = "oredice-api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description.workspace = true
+repository.workspace = true
+keywords.workspace = true
+
+[dependencies]
+solana-program = "^2.1"
+steel = { version = "4.0.2", features = ["spl"] }
+bytemuck = "1.14.3"
+num_enum = "0.7.2"
+serde = { version = "1.0", features = ["derive"] }
+

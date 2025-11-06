@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = ["api", "program", "cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+homepage = "https://example.com/oreDice"
+description = "Learning Solana by building oreDice from scratch"
+repository = ""
+readme = "./README.md"
+keywords = ["solana"]
+
+[profile.release]
+overflow-checks = true
+
+[profile.dev]
+overflow-checks = true
+
